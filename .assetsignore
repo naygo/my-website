@@ -1,0 +1,7 @@
+.git
+.vscode
+.wrangler
+wrangler.jsonc
+.assetsignore
+gen-images.sh
+node_modules
