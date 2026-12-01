@@ -11,7 +11,7 @@ function loadCounter() {
   const counter = document.getElementById("counter");
   if (!counter) return;
 
-  fetch("https://naygo.goatcounter.com/counter/TOTAL.json")
+  fetch("/visits.json")
     .then((r) => r.json())
     .then((d) => {
       showCounter(d.count.replace(/\D/g, ""));
